@@ -144,22 +144,29 @@ bun run lint
 
 ## 🐳 Docker
 
-### Docker Compose
+> ⚠️ Docker ใช้สำหรับ **Web App เท่านั้น** — Mobile App ต้องรันผ่าน Expo บนเครื่องจริง/emulator
+
+### คำสั่งหลัก
 
 ```bash
-# รัน Web App + Mobile App containers
-docker compose up -d
+# Build + รัน (background)
+docker compose up -d --build
 
-# หยุด containers
+# ดู logs แบบ real-time
+docker compose logs -f web-app
+
+# หยุด + ลบ containers
 docker compose down
+
+# Rebuild ไม่ใช้ cache
+docker compose build --no-cache
 ```
 
-**Services:**
+**Service:**
 
-| Service      | Port(s)               | Description             |
-| ------------ | --------------------- | ----------------------- |
-| `web-app`    | `3000`                | Next.js Admin Dashboard |
-| `mobile-app` | `8081`, `19000-19002` | Expo Dev Server         |
+| Service   | Port   | Description             |
+| --------- | ------ | ----------------------- |
+| `web-app` | `3000` | Next.js Admin Dashboard |
 
 ---
 
