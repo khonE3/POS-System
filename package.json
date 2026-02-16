@@ -1,0 +1,23 @@
+{
+  "name": "pos-system-monorepo",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "web-app"
+  ],
+  "scripts": {
+    "mobile": "bun run --filter mobile-app start",
+    "mobile:android": "bun run --filter mobile-app android",
+    "mobile:ios": "bun run --filter mobile-app ios",
+    "web": "bun run --filter web-app dev",
+    "lint": "bun run --filter '*' lint"
+  },
+  "trustedDependencies": [
+    "@react-native/debugger-frontend",
+    "sharp",
+    "esbuild"
+  ],
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}

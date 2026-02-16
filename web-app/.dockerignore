@@ -1,0 +1,28 @@
+# Dependencies (re-installed in container)
+node_modules
+
+# Next.js build output (rebuilt in container)
+.next
+out
+build
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+bun-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
